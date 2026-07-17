@@ -1,0 +1,15 @@
+.Parentcontainer{
+    display: flex;
+    flex-direction: row;
+    row-gap: 20px;
+}
+
+.leftsection{
+     background-color: lightblue; 
+    flex: 1;
+}
+
+.rightsection{
+   background-color: lightpink;
+   flex: 1;
+}

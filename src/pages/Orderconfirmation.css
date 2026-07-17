@@ -1,0 +1,113 @@
+/* Orderconfirmation.css */
+
+.order-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#4facfe,#00f2fe,#43e97b,#38f9d7);
+    padding: 40px;
+}
+
+.order-container {
+    width: 100%;
+    max-width: 650px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+    animation: fadeIn .6s ease;
+}
+
+.success-icon {
+    font-size: 70px;
+    margin-bottom: 15px;
+    animation: bounce 1s infinite alternate;
+}
+
+.order-container h2 {
+    color: #198754;
+    margin-bottom: 20px;
+    font-size: 34px;
+}
+
+.order-id {
+    background: #eef7ff;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #0d6efd;
+}
+
+.order-container p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    background: #f8f9fa;
+    border-left: 5px solid #00bcd4;
+    font-size: 17px;
+}
+
+.order-container p strong {
+    color: #d63384;
+}
+
+.download-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg,#ff512f,#dd2476);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.download-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,.25);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
+}
+
+@media (max-width:600px) {
+    .order-page {
+        padding: 15px;
+    }
+
+    .order-container {
+        padding: 20px;
+    }
+
+    .order-container p {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}
